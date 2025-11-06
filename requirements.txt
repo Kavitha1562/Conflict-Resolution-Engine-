@@ -1,0 +1,15 @@
+streamlit
+pdfminer.six
+pandas
+numpy
+spacy
+nltk
+transformers
+torch
+scikit-learn
+plotly
+reportlab
+langchain
+
+# Note: After installing requirements, download the spaCy model:
+# python -m spacy download en_core_web_sm
